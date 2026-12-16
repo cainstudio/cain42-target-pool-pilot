@@ -1,0 +1,324 @@
+{
+  "seeds": [
+    131,
+    132,
+    133,
+    134,
+    135
+  ],
+  "op_budget": 3000,
+  "arms": {
+    "G0_PLAIN": {
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.29545454545454547,
+      "n": 220,
+      "ops": 519800,
+      "mean_pool": 0.3181818181818182
+    },
+    "FIRST_FIT_POOL1": {
+      "solve_rate": 0.05454545454545454,
+      "wrong_rate": 0.43636363636363634,
+      "n": 220,
+      "ops": 418960,
+      "mean_pool": 0.49090909090909085
+    },
+    "TARGET_POOL_FIRSTFIT": {
+      "solve_rate": 0.05454545454545454,
+      "wrong_rate": 0.43636363636363634,
+      "n": 220,
+      "ops": 625488,
+      "mean_pool": 2.1818181818181817
+    },
+    "HAND_MDL_POOL": {
+      "solve_rate": 0.05454545454545454,
+      "wrong_rate": 0.43636363636363634,
+      "n": 220,
+      "ops": 625488,
+      "mean_pool": 2.1818181818181817
+    },
+    "TARGET_POOL_META": {
+      "solve_rate": 0.05454545454545454,
+      "wrong_rate": 0.43636363636363634,
+      "n": 220,
+      "ops": 514768,
+      "mean_pool": 1.1272727272727274
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 131,
+      "arm": "G0_PLAIN",
+      "n": 44,
+      "solved": 1,
+      "wrong": 12,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.2727272727272727,
+      "mean_pool": 0.29545454545454547,
+      "ops": 110064
+    },
+    {
+      "seed": 131,
+      "arm": "FIRST_FIT_POOL1",
+      "n": 44,
+      "solved": 1,
+      "wrong": 19,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.4318181818181818,
+      "mean_pool": 0.45454545454545453,
+      "ops": 87968
+    },
+    {
+      "seed": 131,
+      "arm": "TARGET_POOL_FIRSTFIT",
+      "n": 44,
+      "solved": 1,
+      "wrong": 19,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.4318181818181818,
+      "mean_pool": 1.7272727272727273,
+      "ops": 129280
+    },
+    {
+      "seed": 131,
+      "arm": "HAND_MDL_POOL",
+      "n": 44,
+      "solved": 1,
+      "wrong": 19,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.4318181818181818,
+      "mean_pool": 1.7272727272727273,
+      "ops": 129280
+    },
+    {
+      "seed": 131,
+      "arm": "TARGET_POOL_META",
+      "n": 44,
+      "solved": 1,
+      "wrong": 19,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.4318181818181818,
+      "mean_pool": 0.7272727272727273,
+      "ops": 106240
+    },
+    {
+      "seed": 132,
+      "arm": "G0_PLAIN",
+      "n": 44,
+      "solved": 1,
+      "wrong": 12,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.2727272727272727,
+      "mean_pool": 0.29545454545454547,
+      "ops": 102976
+    },
+    {
+      "seed": 132,
+      "arm": "FIRST_FIT_POOL1",
+      "n": 44,
+      "solved": 2,
+      "wrong": 18,
+      "solve_rate": 0.045454545454545456,
+      "wrong_rate": 0.4090909090909091,
+      "mean_pool": 0.45454545454545453,
+      "ops": 87528
+    },
+    {
+      "seed": 132,
+      "arm": "TARGET_POOL_FIRSTFIT",
+      "n": 44,
+      "solved": 2,
+      "wrong": 18,
+      "solve_rate": 0.045454545454545456,
+      "wrong_rate": 0.4090909090909091,
+      "mean_pool": 1.9545454545454546,
+      "ops": 123912
+    },
+    {
+      "seed": 132,
+      "arm": "HAND_MDL_POOL",
+      "n": 44,
+      "solved": 2,
+      "wrong": 18,
+      "solve_rate": 0.045454545454545456,
+      "wrong_rate": 0.4090909090909091,
+      "mean_pool": 1.9545454545454546,
+      "ops": 123912
+    },
+    {
+      "seed": 132,
+      "arm": "TARGET_POOL_META",
+      "n": 44,
+      "solved": 2,
+      "wrong": 18,
+      "solve_rate": 0.045454545454545456,
+      "wrong_rate": 0.4090909090909091,
+      "mean_pool": 1.0909090909090908,
+      "ops": 104320
+    },
+    {
+      "seed": 133,
+      "arm": "G0_PLAIN",
+      "n": 44,
+      "solved": 1,
+      "wrong": 14,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.3181818181818182,
+      "mean_pool": 0.3409090909090909,
+      "ops": 101184
+    },
+    {
+      "seed": 133,
+      "arm": "FIRST_FIT_POOL1",
+      "n": 44,
+      "solved": 3,
+      "wrong": 20,
+      "solve_rate": 0.06818181818181818,
+      "wrong_rate": 0.45454545454545453,
+      "mean_pool": 0.5227272727272727,
+      "ops": 80200
+    },
+    {
+      "seed": 133,
+      "arm": "TARGET_POOL_FIRSTFIT",
+      "n": 44,
+      "solved": 3,
+      "wrong": 20,
+      "solve_rate": 0.06818181818181818,
+      "wrong_rate": 0.45454545454545453,
+      "mean_pool": 2.159090909090909,
+      "ops": 125472
+    },
+    {
+      "seed": 133,
+      "arm": "HAND_MDL_POOL",
+      "n": 44,
+      "solved": 3,
+      "wrong": 20,
+      "solve_rate": 0.06818181818181818,
+      "wrong_rate": 0.45454545454545453,
+      "mean_pool": 2.159090909090909,
+      "ops": 125472
+    },
+    {
+      "seed": 133,
+      "arm": "TARGET_POOL_META",
+      "n": 44,
+      "solved": 3,
+      "wrong": 20,
+      "solve_rate": 0.06818181818181818,
+      "wrong_rate": 0.45454545454545453,
+      "mean_pool": 1.2272727272727273,
+      "ops": 101200
+    },
+    {
+      "seed": 134,
+      "arm": "G0_PLAIN",
+      "n": 44,
+      "solved": 1,
+      "wrong": 15,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.3409090909090909,
+      "mean_pool": 0.36363636363636365,
+      "ops": 103136
+    },
+    {
+      "seed": 134,
+      "arm": "FIRST_FIT_POOL1",
+      "n": 44,
+      "solved": 1,
+      "wrong": 20,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.45454545454545453,
+      "mean_pool": 0.4772727272727273,
+      "ops": 82952
+    },
+    {
+      "seed": 134,
+      "arm": "TARGET_POOL_FIRSTFIT",
+      "n": 44,
+      "solved": 1,
+      "wrong": 20,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.45454545454545453,
+      "mean_pool": 2.2045454545454546,
+      "ops": 125280
+    },
+    {
+      "seed": 134,
+      "arm": "HAND_MDL_POOL",
+      "n": 44,
+      "solved": 1,
+      "wrong": 20,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.45454545454545453,
+      "mean_pool": 2.2045454545454546,
+      "ops": 125280
+    },
+    {
+      "seed": 134,
+      "arm": "TARGET_POOL_META",
+      "n": 44,
+      "solved": 1,
+      "wrong": 20,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.45454545454545453,
+      "mean_pool": 0.9090909090909091,
+      "ops": 101560
+    },
+    {
+      "seed": 135,
+      "arm": "G0_PLAIN",
+      "n": 44,
+      "solved": 1,
+      "wrong": 12,
+      "solve_rate": 0.022727272727272728,
+      "wrong_rate": 0.2727272727272727,
+      "mean_pool": 0.29545454545454547,
+      "ops": 102440
+    },
+    {
+      "seed": 135,
+      "arm": "FIRST_FIT_POOL1",
+      "n": 44,
+      "solved": 5,
+      "wrong": 19,
+      "solve_rate": 0.11363636363636363,
+      "wrong_rate": 0.4318181818181818,
+      "mean_pool": 0.5454545454545454,
+      "ops": 80312
+    },
+    {
+      "seed": 135,
+      "arm": "TARGET_POOL_FIRSTFIT",
+      "n": 44,
+      "solved": 5,
+      "wrong": 19,
+      "solve_rate": 0.11363636363636363,
+      "wrong_rate": 0.4318181818181818,
+      "mean_pool": 2.8636363636363638,
+      "ops": 121544
+    },
+    {
+      "seed": 135,
+      "arm": "HAND_MDL_POOL",
+      "n": 44,
+      "solved": 5,
+      "wrong": 19,
+      "solve_rate": 0.11363636363636363,
+      "wrong_rate": 0.4318181818181818,
+      "mean_pool": 2.8636363636363638,
+      "ops": 121544
+    },
+    {
+      "seed": 135,
+      "arm": "TARGET_POOL_META",
+      "n": 44,
+      "solved": 5,
+      "wrong": 19,
+      "solve_rate": 0.11363636363636363,
+      "wrong_rate": 0.4318181818181818,
+      "mean_pool": 1.6818181818181819,
+      "ops": 101448
+    }
+  ]
+}
